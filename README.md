@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 | [Distributed Tracing and Observability](system-design/distributed-tracing/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/c71045f3f7ac33eb56c7eeface6bc866e945ac88) |
 | 2026-11-30 | [Distributed Transactions & Idempotency](system-design/distributed-transactions-idempotency/distributed-transactions.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/926ac36e8521f247641f110c6a3d776925d74875) |
 | 2026-11-29 | [Distributed Transactions: Saga Pattern & Idempotency](system-design/distributed-transactions-saga-idempotency/saga-pattern-overview.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/c3daa5c707b9d8add68b66f19e840f65a9ff25d7) |
 | 2026-11-28 | [Distributed Rate Limiting Strategies](system-design/distributed-rate-limiting-strategies/rate-limiting-intro.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/ab8b67e700e48f51ece6547f9908da2ab9eb3df9) |
