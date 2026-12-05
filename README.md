@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | [Distributed Rate Limiting with Redis and Lua Scripts](system-design/distributed-rate-limiting-redis-lua/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/6c7262fe06408f42365f16d9b6c157761f23e116) |
 | 2026-12-04 | [Distributed Locks with Redis and Redlock](system-design/distributed-locks-redis-redlock/01-distributed-locking-fundamentals.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/7ae61af3ab7fb3cf5f4a8b8750cdc68a40ae8f13) |
 | 2026-12-03 | [Distributed Transaction Outbox Pattern in Node.js](system-design/distributed-transaction-outbox-pattern/outbox-pattern.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/2513015ce3e8493d7d7bfbeca82a3d3c83398b92) |
 | 2026-12-02 | [REST API Design Principles](full-stack/rest-api-design/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/bbda03df6504b4c523cc8ac44317a2d491b493d8) |
