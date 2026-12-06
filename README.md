@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-06 | [Docker Multi-Stage Builds for Node.js](devops/docker-multi-stage/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/fbe2d2054a16e4a781d09dade013e95423bd79c1) |
 | 2026-12-05 | [Distributed Rate Limiting with Redis and Lua Scripts](system-design/distributed-rate-limiting-redis-lua/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/6c7262fe06408f42365f16d9b6c157761f23e116) |
 | 2026-12-04 | [Distributed Locks with Redis and Redlock](system-design/distributed-locks-redis-redlock/01-distributed-locking-fundamentals.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/7ae61af3ab7fb3cf5f4a8b8750cdc68a40ae8f13) |
 | 2026-12-03 | [Distributed Transaction Outbox Pattern in Node.js](system-design/distributed-transaction-outbox-pattern/outbox-pattern.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/2513015ce3e8493d7d7bfbeca82a3d3c83398b92) |
