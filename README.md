@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | [Input Validation and Injection Prevention](full-stack/input-validation-security/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/493fce3bda2e09a5802bf2d8c1ca3b2d9443dadc) |
 | 2026-12-07 | [CI/CD Pipeline with GitHub Actions](devops/cicd-pipeline/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/27ad15572aa65ddedfe3cfc5f634528e2e035652) |
 | 2026-12-06 | [Docker Multi-Stage Builds for Node.js](devops/docker-multi-stage/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/fbe2d2054a16e4a781d09dade013e95423bd79c1) |
 | 2026-12-05 | [Distributed Rate Limiting with Redis and Lua Scripts](system-design/distributed-rate-limiting-redis-lua/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/6c7262fe06408f42365f16d9b6c157761f23e116) |
