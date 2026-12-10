@@ -1,63 +1,59 @@
 import Redis from 'ioredis';
 
-export interface RateLimitResult {
-  allowed: boolean;
-  limit: number;
-  remaining: number;
-  resetTimestamp: number;
+export interface RateLimiterOptions {
+  redis: Redis;
+  windowMs: number;
+  maxRequests: number;
 }
 
-const SLIDING_WINDOW_LUA_SCRIPT = `
-local key = KEYS[1]
-local now = tonumber(ARGV[1])
-local windowSize = tonumber(ARGV[2])
-local limit = tonumber(ARGV[3])
+export class RedisRateLimiter {
+  private redis: Redis;
+  private windowMs: number;
+  private maxRequests: number;
 
--- Clear old entries outside the current window
-redis.call('ZREMRANGEBYSCORE', key, 0, now - windowSize)
+  constructor(options: RateLimiterOptions) {
+    this.redis = options.redis;
+    this.windowMs = options.windowMs;
+    this.maxRequests = options.maxRequests;
+  }
 
--- Count current requests in window
-local currentRequests = redis.call('ZCARD', key)
-
-if currentRequests < limit then
-    -- Add current request timestamp
+  private static luaScript = `
+    local key = KEYS[1]
+    local window = tonumber(ARGV[1])
+    local limit = tonumber(ARGV[2])
+    local now = tonumber(ARGV[3])
+    
+    local clearBefore = now - window
+    redis.call('ZREMRANGEBYSCORE', key, 0, clearBefore)
+    
+    local currentCount = redis.call('ZCARD', key)
+    if currentCount >= limit then
+        return 0
+    end
+    
     redis.call('ZADD', key, now, now)
-    -- Set expiration to clean up idle keys
-    redis.call('PEXPIRE', key, windowSize)
-    return {1, limit - (currentRequests + 1)}
-else
-    return {0, 0}
-end
-`;
+    redis.call('EXPIRE', key, math.ceil(window / 1000))
+    return 1
+  `;
 
-export class DistributedRateLimiter {
-  constructor(private readonly redis: Redis) {}
-
-  async checkLimit(
-    identifier: string,
-    limit: number,
-    windowMs: number
-  ): Promise<RateLimitResult> {
-    const key = `rate:limit:${identifier}`;
+  async consume(identifier: string):
+    Promise<{ allowed: boolean; remaining: number }> {
+    const key = `rate_limit:${identifier}`;
     const now = Date.now();
 
-    const result = (await this.redis.eval(
-      SLIDING_WINDOW_LUA_SCRIPT,
+    const result = await this.redis.eval(
+      RedisRateLimiter.luaScript,
       1,
       key,
-      now,
-      windowMs,
-      limit
-    )) as [number, number];
+      this.windowMs,
+      this.maxRequests,
+      now
+    );
 
-    const allowed = result[0] === 1;
-    const remaining = result[1];
+    const allowed = result === 1;
+    const currentCount = await this.redis.zcard(key);
+    const remaining = Math.max(0, this.maxRequests - currentCount);
 
-    return {
-      allowed,
-      limit,
-      remaining,
-      resetTimestamp: now + windowMs,
-    };
+    return { allowed, remaining };
   }
 }
