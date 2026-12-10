@@ -1,16 +1,33 @@
-# Distributed Rate Limiting via Redis & Lua
+# Distributed Rate Limiting: Sliding Window Counter via Redis Lua
 
 ## The Problem
-In-memory rate limiters fail in horizontal scale deployments. Multiple instances of Node.js servers need a shared, atomic state to enforce strict API limits.
+In distributed microservices, standard application-layer rate limiting fails due to race conditions. Checking a counter, evaluating a threshold, and incrementing it are non-atomic operations across multiple instances.
 
-## Why Sliding Window Log with Lua?
-- **Fixed Window** allows bursts at window boundaries (2x traffic spike).
-- **Sliding Window Counter** approximates counts.
-- **Sliding Window Log** via Redis Sorted Sets (`ZSET`) gives exact precision.
-- **Lua Scripts** ensure atomicity: check and update operations happen in a single Redis evaluation cycle without race conditions.
+## Why Redis + Lua?
+- Redis single-threaded execution model guarantees atomicity.
+- Lua scripts execute entirely within Redis without yielding, preventing interleaved commands.
+- Avoids network round-trip overhead of multi-command transactions (MULTI/EXEC).
 
-## Architecture
-1. Client request hits API Gateway / Node Service.
-2. Service executes Redis EVAL command with user identifier and timestamp.
-3. Lua script removes old entries outside the time window, counts remaining elements, and adds the current request timestamp if under the limit.
-4. Returns remaining tokens and TTL.
+## Algorithm: Sliding Window Log vs Counter
+- **Logs**: Exact, but high memory footprint (stores every timestamp).
+- **Counters (Chosen)**: Fixed window memory-efficient, but allows bursts at window edges. *Sliding Window Counter* approximates this by blending the previous window count with the current window weight.
+
+```lua
+-- Sliding window rate limiter lua script
+local key = KEYS[1]
+local window = tonumber(ARGV[1])
+local limit = tonumber(ARGV[2])
+local now = tonumber(ARGV[3])
+
+local clearBefore = now - window
+redis.call('ZREMRANGEBYSCORE', key, 0, clearBefore)
+
+local currentCount = redis.call('ZCARD', key)
+if currentCount >= limit then
+    return 0
+end
+
+redis.call('ZADD', key, now, now)
+redis.call('EXPIRE', key, math.ceil(window / 1000))
+return 1
+```
