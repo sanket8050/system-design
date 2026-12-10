@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-10 | [Distributed Rate Limiting with Redis and Lua](system-design/distributed-rate-limiting-redis-lua/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/b70e8481d5bc985f5e3de39ca1c303d0ef74d9e1) |
 | 2026-12-09 | [CAP Theorem Deep Dive](system-design/cap-theorem/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/94cb8062aea98c1b5761e4dd4a94589b29bd7e84) |
 | 2026-12-08 | [Input Validation and Injection Prevention](full-stack/input-validation-security/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/493fce3bda2e09a5802bf2d8c1ca3b2d9443dadc) |
 | 2026-12-07 | [CI/CD Pipeline with GitHub Actions](devops/cicd-pipeline/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/27ad15572aa65ddedfe3cfc5f634528e2e035652) |
