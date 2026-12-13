@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-13 | [Event-Driven Architecture with Message Queues](system-design/event-driven-architecture/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/6976fb6255bbbce71d611b7f2e0fe9d095ff2d8e) |
 | 2026-12-12 | [Database Sharding Strategies](system-design/database-sharding/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/1c1df1322cb1e9c6a0f1b85f6c47614709d536f8) |
 | 2026-12-11 | [Distributed Tracing and OpenTelemetry Context Propagation](system-design/distributed-tracing-opentelemetry/01-distributed-tracing-fundamentals.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/ec4ae76b6f96153b5f3c9c82bb48ec0cd940bb7e) |
 | 2026-12-10 | [Distributed Rate Limiting with Redis and Lua](system-design/distributed-rate-limiting-redis-lua/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/b70e8481d5bc985f5e3de39ca1c303d0ef74d9e1) |
