@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | [Caching Strategies: Cache-Aside, Write-Through, Write-Behind](system-design/caching-strategies/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/55a7ffa2576fe8a9cd197d71bde2e10981651a46) |
 | 2026-12-14 | [Load Balancing Algorithms](system-design/load-balancing/notes.ts) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/b6b59b6ae3f0b880337fca78a275129ab390c3ae) |
 | 2026-12-13 | [Event-Driven Architecture with Message Queues](system-design/event-driven-architecture/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/6976fb6255bbbce71d611b7f2e0fe9d095ff2d8e) |
 | 2026-12-12 | [Database Sharding Strategies](system-design/database-sharding/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/1c1df1322cb1e9c6a0f1b85f6c47614709d536f8) |
