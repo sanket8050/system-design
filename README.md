@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-17 | [REST API Design Principles](full-stack/rest-api-design/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/a6800481e3e965ed4ff9b58762d02b0164579eab) |
 | 2026-12-16 | [Distributed Tracing and Observability](system-design/distributed-tracing/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/42ff20571a2fa1ee5ceaba2dc966a9fc1f43548b) |
 | 2026-12-15 | [Caching Strategies: Cache-Aside, Write-Through, Write-Behind](system-design/caching-strategies/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/55a7ffa2576fe8a9cd197d71bde2e10981651a46) |
 | 2026-12-14 | [Load Balancing Algorithms](system-design/load-balancing/notes.ts) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/b6b59b6ae3f0b880337fca78a275129ab390c3ae) |
