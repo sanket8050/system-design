@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-20 | [Distributed Rate Limiting with Redis Cluster](system-design/distributed-rate-limiting-redis/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/3ef826ed47c634c0a9d0f090090ab96c80b5470d) |
 | 2026-12-19 | [Database Transactions and ACID Properties](full-stack/database-transactions/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/1b969b311c2d1878970a978310382db443337b42) |
 | 2026-12-18 | [JWT Authentication and Authorization](full-stack/jwt-authentication/notes.ts) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/01c64967b294824ce3dc501b25181b3019f82e10) |
 | 2026-12-17 | [REST API Design Principles](full-stack/rest-api-design/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/a6800481e3e965ed4ff9b58762d02b0164579eab) |
