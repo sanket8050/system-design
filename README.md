@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | [CI/CD Pipeline with GitHub Actions](devops/cicd-pipeline/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/6f41b0d666e73121773e3400c1107841c6368f2b) |
 | 2026-12-21 | [Docker Multi-Stage Builds for Node.js](devops/docker-multi-stage/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/d0b502a4ac5aca179a1deef70cdc4e343f4aa4b3) |
 | 2026-12-20 | [Distributed Rate Limiting with Redis Cluster](system-design/distributed-rate-limiting-redis/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/3ef826ed47c634c0a9d0f090090ab96c80b5470d) |
 | 2026-12-19 | [Database Transactions and ACID Properties](full-stack/database-transactions/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/1b969b311c2d1878970a978310382db443337b42) |
