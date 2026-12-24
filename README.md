@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | [CAP Theorem Deep Dive](system-design/cap-theorem/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/a6cb535277c2fd83525d371b94dcf94f3e4a8ab7) |
 | 2026-12-23 | [Input Validation and Injection Prevention](full-stack/input-validation-security/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/67868dfb5a321c0cd639b8d054559fa27e31e098) |
 | 2026-12-22 | [CI/CD Pipeline with GitHub Actions](devops/cicd-pipeline/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/6f41b0d666e73121773e3400c1107841c6368f2b) |
 | 2026-12-21 | [Docker Multi-Stage Builds for Node.js](devops/docker-multi-stage/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/d0b502a4ac5aca179a1deef70cdc4e343f4aa4b3) |
