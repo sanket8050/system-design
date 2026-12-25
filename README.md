@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | [Consistent Hashing for Distributed Systems](system-design/consistent-hashing/notes.ts) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/ba67d8504db09f9998daf3b4680d5fcf862f431c) |
 | 2026-12-24 | [CAP Theorem Deep Dive](system-design/cap-theorem/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/a6cb535277c2fd83525d371b94dcf94f3e4a8ab7) |
 | 2026-12-23 | [Input Validation and Injection Prevention](full-stack/input-validation-security/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/67868dfb5a321c0cd639b8d054559fa27e31e098) |
 | 2026-12-22 | [CI/CD Pipeline with GitHub Actions](devops/cicd-pipeline/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/6f41b0d666e73121773e3400c1107841c6368f2b) |
