@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-26 | [Distributed Rate Limiting with Redis and Lua](system-design/distributed-rate-limiting-redis-lua/rate-limiter-notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/f6ea6bd51f722aed2d6dc580ed6db8963cd2630d) |
 | 2026-12-25 | [Consistent Hashing for Distributed Systems](system-design/consistent-hashing/notes.ts) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/ba67d8504db09f9998daf3b4680d5fcf862f431c) |
 | 2026-12-24 | [CAP Theorem Deep Dive](system-design/cap-theorem/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/a6cb535277c2fd83525d371b94dcf94f3e4a8ab7) |
 | 2026-12-23 | [Input Validation and Injection Prevention](full-stack/input-validation-security/notes.md) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/67868dfb5a321c0cd639b8d054559fa27e31e098) |
