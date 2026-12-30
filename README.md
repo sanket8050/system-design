@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | [Distributed Locks with Redis and Redlock](system-design/distributed-locks-redis-redlock/01-distributed-locks-theory.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/4b53687038a9a1b17ef2fd2755590ccf57f75869) |
 | 2026-12-29 | [Load Balancing Algorithms](system-design/load-balancing/notes.ts) | `TypeScript` | `Intermediate` | [Commit](https://github.com/sanket8050/system-design/commit/0be6b181cc737e2c2ea39f671d0ffd980972f360) |
 | 2026-12-28 | [Event-Driven Architecture with Message Queues](system-design/event-driven-architecture/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/60345b02186a7889c4dabf3e35c8073b7b5fa485) |
 | 2026-12-27 | [Distributed Rate Limiting with Redis Cluster](system-design/distributed-rate-limiting-redis-cluster/rate-limiting-fundamentals.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/1b113b6deac27f685daf6534d69a828e6865017f) |
