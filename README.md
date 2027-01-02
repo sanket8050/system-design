@@ -6,6 +6,7 @@ Personal repository for daily code practice, algorithmic problem solving, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | [Distributed Rate Limiting with Redis and Lua](system-design/distributed-rate-limiting-redis-lua/01-rate-limiter-architecture.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/aa50d6f4e03f2a2e0394f99a32108658e8bab2ae) |
 | 2027-01-01 | [Distributed Rate Limiting with Redis and Lua](system-design/distributed-rate-limiting-redis-lua/rate-limiting-patterns.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/73e68286617ccc2814fba2fe92e3f295f72177b2) |
 | 2026-12-31 | [Distributed Tracing and Observability](system-design/distributed-tracing/notes.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/11f53d6af702ce0b87ae4a3b761b0ff908e3c8da) |
 | 2026-12-30 | [Distributed Locks with Redis and Redlock](system-design/distributed-locks-redis-redlock/01-distributed-locks-theory.md) | `TypeScript` | `Advanced` | [Commit](https://github.com/sanket8050/system-design/commit/4b53687038a9a1b17ef2fd2755590ccf57f75869) |
